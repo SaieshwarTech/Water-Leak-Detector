@@ -1,0 +1,13 @@
+Secure Water Leak Detector
+==========================
+
+   +-----------------+     +-------------------+     +------------------+
+   | Water sensor    | --> |      ESP32        | --> | Relay + Cloud    |
+   |   (INPUT)       |     |  (controller)     |     |  (OUTPUT/CLOUD)  |
+   +-----------------+     +-------------------+     +------------------+
+                                   |
+                                   v
+                            Wi-Fi / TLS / MQTT
+                                   |
+                                   v
+                        Backend (Node/Express) --> MongoDB --> Dashboard
